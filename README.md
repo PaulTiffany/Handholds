@@ -3,12 +3,11 @@
 **A musical documentary by Paul Carver Tiffany III** · 5 min 53 sec<br>
 BGI Commons · Omega Builders · December 18, 2026
 
-<!-- YOUTUBE_WATCH_URL pending. When available, set [film] below to that URL and change the status to Watch on YouTube. -->
 [![The Handholds — What We Built Together in 2026. A builder gathers four strands of music as a butterfly rises above the scaffold.](delivery/thumbnail.png)][film]
 
-[film]: delivery/Transcript.md
+[film]: https://www.youtube.com/watch?v=crwjWjTGkgQ
 
-**YouTube link coming soon** · Select the poster to read the film.<br>
+**[▶ Watch on YouTube][film]** · Select the poster to play the film.<br>
 [Read the film](delivery/Transcript.md) · [English captions](delivery/English%20captions.srt) · [Credits and music](delivery/Credits.md) · [How it was made](PROVENANCE.md)
 
 *Who holds the eraser?* In June, it was a question about a mark on a drawing board. By September, it was a question about what a child gets to do for themselves.
