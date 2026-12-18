@@ -29,7 +29,7 @@ In between, we tried to price the future cost of a choice, learned when it pays 
 | **01:59 · August** | [AlphaClaw](https://github.com/PaulTiffany/AlphaClaw) · [Team 13](https://bgicommons.org/teams/13) · [Contributor Wiki](https://github.com/PaulTiffany/AlphaClaw/wiki) | [Multimodal in, symbolic out](https://youtu.be/IIjwI9CX4Vs), narrated and edited by Derek Tiffany |
 | **03:36 · September** | [StickerBook](https://github.com/PaulTiffany/stickerbook) · [Play in six worlds](https://paultiffany.github.io/stickerbook/) · [The recorded run](https://github.com/PaulTiffany/stickerbook/blob/main/video/data/proof.json) | [I’m Upping My P(HOP)](https://youtu.be/vpu4tmhyj04), the original music video |
 
-Two open-source projects made these experiments possible. [BGI Foundry’s Omega](https://github.com/BGI-Foundry/Omega/tree/main) runs the agents in the powered StickerBook prototype. [TrueAGI’s FabricPC](https://github.com/trueagi-io/FabricPC) supplied the predictive coding tools for the Bellman investigation.
+Three open-source technologies underpin these experiments. [BGI Foundry’s Omega](https://github.com/BGI-Foundry/Omega/tree/main) runs the agents in the powered StickerBook prototype. [Compitum](https://github.com/PaulTiffany/compitum), a geometrically aware AI router with constraint-aware model selection and shadow pricing, provided the economic routing framework for the Bellman investigation. [TrueAGI’s FabricPC](https://github.com/trueagi-io/FabricPC) supplied its predictive coding tools. The Bellman results are documented in Compitum’s [dedicated research branch](https://github.com/PaulTiffany/compitum/tree/submission/bellman-shadow-pricing).
 
 ### Bellman at AGI-26
 
