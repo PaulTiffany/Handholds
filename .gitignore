@@ -1,0 +1,31 @@
+# Publish the selected editorial record, never the media workspace by default.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/NOTICE
+!/PROVENANCE.md
+!/delivery/
+/delivery/*
+!/delivery/Credits.md
+!/delivery/English captions.srt
+!/delivery/Transcript.md
+!/delivery/Word timings.csv
+!/delivery/SHA256SUMS.txt
+!/delivery/YOUTUBE.md
+!/delivery/thumbnail.png
+!/delivery/thumbnail.jpg
+!/publication/
+/publication/*
+!/publication/*.svg
+!/publication/*.mjs
+!/publication/*.py
+!/production/
+/production/*
+!/production/*.py
+!/record/
+/record/*
+!/record/*.json
+!/record/*.csv
+!/record/*.txt

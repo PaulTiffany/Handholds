@@ -1,0 +1,145 @@
+[
+  {
+    "id": 0,
+    "time_base": "1/1000",
+    "start": 0,
+    "start_time": "0.000000",
+    "end": 3450,
+    "end_time": "3.450000",
+    "tags": {
+      "title": "The Handholds"
+    }
+  },
+  {
+    "id": 1,
+    "time_base": "1/1000",
+    "start": 3450,
+    "start_time": "3.450000",
+    "end": 44030,
+    "end_time": "44.030000",
+    "tags": {
+      "title": "June | Chalked"
+    }
+  },
+  {
+    "id": 2,
+    "time_base": "1/1000",
+    "start": 44030,
+    "start_time": "44.030000",
+    "end": 88740,
+    "end_time": "88.740000",
+    "tags": {
+      "title": "July | Bellman shadow pricing"
+    }
+  },
+  {
+    "id": 3,
+    "time_base": "1/1000",
+    "start": 88740,
+    "start_time": "88.740000",
+    "end": 119070,
+    "end_time": "119.070000",
+    "tags": {
+      "title": "A concert of models"
+    }
+  },
+  {
+    "id": 4,
+    "time_base": "1/1000",
+    "start": 119070,
+    "start_time": "119.070000",
+    "end": 136170,
+    "end_time": "136.170000",
+    "tags": {
+      "title": "August | AlphaClaw"
+    }
+  },
+  {
+    "id": 5,
+    "time_base": "1/1000",
+    "start": 136170,
+    "start_time": "136.170000",
+    "end": 175540,
+    "end_time": "175.540000",
+    "tags": {
+      "title": "The encounter"
+    }
+  },
+  {
+    "id": 6,
+    "time_base": "1/1000",
+    "start": 175540,
+    "start_time": "175.540000",
+    "end": 215840,
+    "end_time": "215.840000",
+    "tags": {
+      "title": "Chad and the grace"
+    }
+  },
+  {
+    "id": 7,
+    "time_base": "1/1000",
+    "start": 215840,
+    "start_time": "215.840000",
+    "end": 269950,
+    "end_time": "269.950000",
+    "tags": {
+      "title": "September | StickerBook"
+    }
+  },
+  {
+    "id": 8,
+    "time_base": "1/1000",
+    "start": 269950,
+    "start_time": "269.950000",
+    "end": 276200,
+    "end_time": "276.200000",
+    "tags": {
+      "title": "The playground"
+    }
+  },
+  {
+    "id": 9,
+    "time_base": "1/1000",
+    "start": 276200,
+    "start_time": "276.200000",
+    "end": 294560,
+    "end_time": "294.560000",
+    "tags": {
+      "title": "What we built together"
+    }
+  },
+  {
+    "id": 10,
+    "time_base": "1/1000",
+    "start": 294560,
+    "start_time": "294.560000",
+    "end": 340220,
+    "end_time": "340.220000",
+    "tags": {
+      "title": "2027 | The invitation"
+    }
+  },
+  {
+    "id": 11,
+    "time_base": "1/1000",
+    "start": 340220,
+    "start_time": "340.220000",
+    "end": 346970,
+    "end_time": "346.970000",
+    "tags": {
+      "title": "Come build with us"
+    }
+  },
+  {
+    "id": 12,
+    "time_base": "1/1000",
+    "start": 346970,
+    "start_time": "346.970000",
+    "end": 352933,
+    "end_time": "352.933000",
+    "tags": {
+      "title": "Credits"
+    }
+  }
+]

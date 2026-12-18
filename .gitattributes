@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+# Preserve the original delivery byte hashes on all platforms.
+delivery/*.csv -text
+delivery/*.srt -text
+delivery/Credits.md -text
+delivery/Transcript.md -text
+delivery/SHA256SUMS.txt -text

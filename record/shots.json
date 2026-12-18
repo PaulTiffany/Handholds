@@ -1,0 +1,297 @@
+[
+ {
+  "start": 0,
+  "name": "Overture / The Handholds",
+  "dissolve": 0
+ },
+ {
+  "start": 3.45,
+  "name": "Who holds the eraser?",
+  "dissolve": 0.32
+ },
+ {
+  "start": 5.54,
+  "name": "June / Back to the Drawing Board",
+  "dissolve": 0.24
+ },
+ {
+  "start": 8.68,
+  "name": "Chalked / local contract test",
+  "dissolve": 0.28
+ },
+ {
+  "start": 17.0,
+  "name": "A successful write?",
+  "dissolve": 0.38
+ },
+ {
+  "start": 25.28,
+  "name": "The contract, running locally",
+  "dissolve": 0.26
+ },
+ {
+  "start": 32.49,
+  "name": "The Terms",
+  "dissolve": 0.44
+ },
+ {
+  "start": 38.02,
+  "name": "The Terms / Open, alive, yours",
+  "dissolve": 0.52
+ },
+ {
+  "start": 44.03,
+  "name": "July / Compitum",
+  "dissolve": 0.36
+ },
+ {
+  "start": 49.51,
+  "name": "Price meets action / original Open Build film",
+  "dissolve": 0.32
+ },
+ {
+  "start": 54.52,
+  "name": "Seven tranches",
+  "dissolve": 0.38
+ },
+ {
+  "start": 58.22,
+  "name": "Bellman / the future we give up",
+  "dissolve": 0.25
+ },
+ {
+  "start": 64.8,
+  "name": "6.5 / measured regret",
+  "dissolve": 0.25
+ },
+ {
+  "start": 68.47,
+  "name": "The next question / certified states",
+  "dissolve": 0.3
+ },
+ {
+  "start": 72.76,
+  "name": "Tranche 7 / the harder test",
+  "dissolve": 0.27
+ },
+ {
+  "start": 79.73,
+  "name": "Paul / recovering the mathematics",
+  "dissolve": 0.61
+ },
+ {
+  "start": 88.74,
+  "name": "Two verdicts / the proof film",
+  "dissolve": 0.45
+ },
+ {
+  "start": 95.83,
+  "name": "A concert of models",
+  "dissolve": 0.43
+ },
+ {
+  "start": 109.63,
+  "name": "Six Miniatures / Concert",
+  "dissolve": 0.5
+ },
+ {
+  "start": 119.07,
+  "name": "August / AlphaClaw",
+  "dissolve": 0.42
+ },
+ {
+  "start": 122.38,
+  "name": "Perceive once / Derek Tiffany",
+  "dissolve": 0.33
+ },
+ {
+  "start": 130.19,
+  "name": "V3-B / measured cost",
+  "dissolve": 0.29
+ },
+ {
+  "start": 136.17,
+  "name": "The archive / Team 13",
+  "dissolve": 0.51
+ },
+ {
+  "start": 139.61,
+  "name": "The roster / Team 13",
+  "dissolve": 0.51
+ },
+ {
+  "start": 146.77,
+  "name": "Sheila / reading the Constitution",
+  "dissolve": 0.56
+ },
+ {
+  "start": 155.05,
+  "name": "Derek / showing the work",
+  "dissolve": 0.61
+ },
+ {
+  "start": 161.62,
+  "name": "The shared notebook / August 15",
+  "dissolve": 0.69
+ },
+ {
+  "start": 168.45,
+  "name": "Encounter / three voices",
+  "dissolve": 0.82
+ },
+ {
+  "start": 175.54,
+  "name": "An unlikely philosopher",
+  "dissolve": 0.21
+ },
+ {
+  "start": 181.14,
+  "name": "Chad",
+  "dissolve": 0.03
+ },
+ {
+  "start": 182.38,
+  "name": "Three imperatives",
+  "dissolve": 0.04
+ },
+ {
+  "start": 186.57,
+  "name": "Pride",
+  "dissolve": 0.06
+ },
+ {
+  "start": 188.78,
+  "name": "Discovery",
+  "dissolve": 0.18
+ },
+ {
+  "start": 191.67,
+  "name": "Room",
+  "dissolve": 0.23
+ },
+ {
+  "start": 194.82,
+  "name": "Fail / slack / handholds",
+  "dissolve": 0.15
+ },
+ {
+  "start": 201.91,
+  "name": "Grace / two hands",
+  "dissolve": 0.47
+ },
+ {
+  "start": 207.01,
+  "name": "Six Miniatures / Grace",
+  "dissolve": 0.45
+ },
+ {
+  "start": 215.84,
+  "name": "September / StickerBook",
+  "dissolve": 0.29
+ },
+ {
+  "start": 220.17,
+  "name": "StickerBook / captured gestures",
+  "dissolve": 0.36
+ },
+ {
+  "start": 229.39,
+  "name": "Who makes the frog hop?",
+  "dissolve": 0.27
+ },
+ {
+  "start": 233.52,
+  "name": "All six worlds",
+  "dissolve": 0.44
+ },
+ {
+  "start": 242.33,
+  "name": "Pictures. Stickers. Play.",
+  "dissolve": 0.06
+ },
+ {
+  "start": 244.02,
+  "name": "Two Omegas / one kernel",
+  "dissolve": 0.14
+ },
+ {
+  "start": 256,
+  "name": "Real receipts / P(HOP)",
+  "dissolve": 0.18
+ },
+ {
+  "start": 261.7,
+  "name": "The child keeps the controls",
+  "dissolve": 0.29
+ },
+ {
+  "start": 269.95,
+  "name": "Six Miniatures / Playground",
+  "dissolve": 0.17
+ },
+ {
+  "start": 276.2,
+  "name": "What each project afforded the next",
+  "dissolve": 0.37
+ },
+ {
+  "start": 281.11,
+  "name": "The community record",
+  "dissolve": 0.49
+ },
+ {
+  "start": 286.15,
+  "name": "September / the captured run",
+  "dissolve": 0.36
+ },
+ {
+  "start": 290.99,
+  "name": "Open source",
+  "dissolve": 0.38
+ },
+ {
+  "start": 294.56,
+  "name": "An invitation / 2027",
+  "dissolve": 0.47
+ },
+ {
+  "start": 297.35,
+  "name": "Interoperable worlds / concept",
+  "dissolve": 0.42
+ },
+ {
+  "start": 310.95,
+  "name": "Capability and permission",
+  "dissolve": 0.47
+ },
+ {
+  "start": 318.18,
+  "name": "A place at the table",
+  "dissolve": 0.54
+ },
+ {
+  "start": 324.82,
+  "name": "BGI Commons",
+  "dissolve": 0.49
+ },
+ {
+  "start": 330.27,
+  "name": "Together",
+  "dissolve": 0.55
+ },
+ {
+  "start": 336.24,
+  "name": "Handholds",
+  "dissolve": 0.51
+ },
+ {
+  "start": 340.22,
+  "name": "Six Miniatures / Invitation",
+  "dissolve": 0.46
+ },
+ {
+  "start": 346.97,
+  "name": "Credits / BGI Commons",
+  "dissolve": 0.47
+ }
+]

@@ -1,0 +1,589 @@
+1
+00:00:00,000 --> 00:00:03,738
+[Strings play a short, rising figure.]
+
+2
+00:00:03,804 --> 00:00:05,481
+Who holds the eraser?
+
+3
+00:00:05,547 --> 00:00:07,755
+In June, working with OmegaClaw,
+
+4
+00:00:07,821 --> 00:00:10,369
+we built a little
+drawing board called Chalked.
+
+5
+00:00:10,435 --> 00:00:11,693
+Anyone could read the board.
+
+6
+00:00:11,759 --> 00:00:13,907
+Artificial intelligences could contribute,
+
+7
+00:00:13,973 --> 00:00:16,956
+but the eraser for a person's mark
+stayed with people.
+
+8
+00:00:17,022 --> 00:00:20,061
+Building it exposed limitations
+in OmegaClaw itself.
+
+9
+00:00:20,127 --> 00:00:21,931
+Even a tool reporting a successful write
+
+10
+00:00:21,997 --> 00:00:25,323
+wasn't sufficient evidence that
+the file had been written correctly.
+
+11
+00:00:25,389 --> 00:00:29,196
+So we stubbed the agent interaction
+and demonstrated the contract locally,
+
+12
+00:00:29,262 --> 00:00:32,375
+rather than pretending we had
+secured a live shared platform.
+
+13
+00:00:32,643 --> 00:00:35,044
+Localhost was
+our ethical starting point.
+
+14
+00:00:35,332 --> 00:00:37,934
+Before asking how intelligent
+a platform could become,
+
+15
+00:00:38,000 --> 00:00:41,478
+we wanted to ask who had the authority
+to decide what happened there.
+
+16
+00:00:41,544 --> 00:00:44,087
+The platform itself was
+an ethical proposition.
+
+17
+00:00:44,153 --> 00:00:45,632
+In July, through Open Build,
+
+18
+00:00:45,698 --> 00:00:49,607
+we investigated whether predictive coding
+could improve economic decision-making.
+
+19
+00:00:49,673 --> 00:00:52,157
+We ran experiments.
+We encountered failures.
+
+20
+00:00:52,223 --> 00:00:54,593
+We revised our instruments
+of investigation.
+
+21
+00:00:54,659 --> 00:00:56,135
+And somewhere along the way,
+
+22
+00:00:56,201 --> 00:00:58,135
+we rediscovered something we already knew.
+
+23
+00:00:58,201 --> 00:00:59,164
+Bellman.
+
+24
+00:00:59,230 --> 00:01:01,321
+We had been pricing
+the resources an action consumed
+
+25
+00:01:01,387 --> 00:01:04,857
+without correctly accounting for
+the future opportunities it would cost us.
+
+26
+00:01:04,923 --> 00:01:08,381
+Once we corrected that, we recovered
+the entire measured economic gap.
+
+27
+00:01:08,447 --> 00:01:11,490
+But we wanted to discover whether
+FabricPC could take us further.
+
+28
+00:01:11,556 --> 00:01:12,815
+So we kept going.
+
+29
+00:01:12,881 --> 00:01:16,609
+Under the conditions we tested,
+simpler models proved more effective.
+
+30
+00:01:16,675 --> 00:01:19,936
+Claude concluded that
+our investigation of FabricPC had failed.
+
+31
+00:01:20,002 --> 00:01:21,074
+I saw something else.
+
+32
+00:01:21,140 --> 00:01:28,981
+[Instrumental music]
+
+33
+00:01:29,047 --> 00:01:32,952
+FabricPC didn't have to be
+the best instrument for every task
+
+34
+00:01:33,018 --> 00:01:35,994
+to have been an invaluable
+instrument in our investigation.
+
+35
+00:01:36,060 --> 00:01:38,250
+We don't need one model to do everything.
+
+36
+00:01:38,316 --> 00:01:39,940
+We need a concert of models,
+
+37
+00:01:40,006 --> 00:01:42,260
+working in synchrony with human judgment
+
+38
+00:01:42,326 --> 00:01:44,637
+and the body of learning
+that came before us.
+
+39
+00:01:44,902 --> 00:01:47,686
+That body of learning
+is something we inherit,
+
+40
+00:01:47,752 --> 00:01:49,924
+contribute to, and pass on.
+
+41
+00:01:51,583 --> 00:01:57,244
+♪ One voice need not be every voice. ♪
+
+42
+00:01:59,375 --> 00:02:01,260
+In August, with AlphaClaw,
+
+43
+00:02:01,635 --> 00:02:04,189
+we built a proprioceptive layer
+for Omega,
+
+44
+00:02:04,255 --> 00:02:07,400
+separating sensoral processing
+from symbolic inference.
+
+45
+00:02:07,760 --> 00:02:10,024
+Perceive once. Reason many times.
+
+46
+00:02:10,340 --> 00:02:12,834
+We wanted to make
+intelligence more economical,
+
+47
+00:02:12,900 --> 00:02:15,704
+without confusing its capacities
+with its authority.
+
+48
+00:02:16,460 --> 00:02:18,985
+But something else happened
+during that HyperSprint.
+
+49
+00:02:20,000 --> 00:02:21,894
+My septuagenarian mother,
+
+50
+00:02:21,960 --> 00:02:25,173
+and my brother, a chief AI architect,
+
+51
+00:02:25,239 --> 00:02:26,424
+joined my team.
+
+52
+00:02:27,190 --> 00:02:28,367
+We worked to make a surface
+
+53
+00:02:28,433 --> 00:02:31,334
+through which people
+with very different technical capacities
+
+54
+00:02:31,400 --> 00:02:34,765
+could contribute, meaningfully,
+to the same undertaking.
+
+55
+00:02:35,640 --> 00:02:39,025
+And BGI Commons brought
+my mother and brother
+
+56
+00:02:40,000 --> 00:02:41,465
+into the same room!
+
+57
+00:02:43,000 --> 00:02:44,305
+That was a victory
+
+58
+00:02:45,580 --> 00:02:48,884
+no benchmark could have anticipated.
+
+59
+00:02:48,950 --> 00:02:55,729
+[Strings give way to a piano.]
+
+60
+00:02:55,795 --> 00:02:57,274
+Somewhat ridiculously,
+
+61
+00:02:57,340 --> 00:03:01,122
+we also found philosophical
+inspiration in an internet meme.
+
+62
+00:03:01,188 --> 00:03:02,363
+...Chad.
+
+63
+00:03:02,429 --> 00:03:03,596
+See what is true;
+
+64
+00:03:03,662 --> 00:03:04,915
+accept what is true;
+
+65
+00:03:05,168 --> 00:03:06,547
+fix what is false.
+
+66
+00:03:06,613 --> 00:03:08,746
+Don't waste your life
+defending your pride!
+
+67
+00:03:08,812 --> 00:03:11,640
+We shouldn't have to be afraid
+of discovering that we were wrong.
+
+68
+00:03:11,706 --> 00:03:14,370
+But that requires leaving
+ourselves room to be wrong.
+
+69
+00:03:14,899 --> 00:03:17,114
+A good idea must be allowed to fail.
+
+70
+00:03:17,180 --> 00:03:19,157
+A good system leaves slack.
+
+71
+00:03:19,223 --> 00:03:21,916
+A good team leaves
+handholds for other people.
+
+72
+00:03:21,982 --> 00:03:23,650
+We wanted to be ambitious,
+
+73
+00:03:23,716 --> 00:03:27,130
+and to afford one another
+the grace to make mistakes.
+
+74
+00:03:27,606 --> 00:03:30,363
+♪ Leave a little room to be wrong. ♪
+
+75
+00:03:30,937 --> 00:03:35,423
+♪ A good team leaves
+handholds for other people. ♪
+
+76
+00:03:36,054 --> 00:03:37,262
+In September,
+
+77
+00:03:37,328 --> 00:03:40,244
+we brought Chalked and AlphaClaw
+together in StickerBook.
+
+78
+00:03:40,310 --> 00:03:42,923
+This time,
+we were thinking about children.
+
+79
+00:03:42,989 --> 00:03:46,245
+Artificial intelligence can do
+extraordinary things for us.
+
+80
+00:03:46,311 --> 00:03:48,847
+But some of the things
+we do are extraordinary
+
+81
+00:03:48,913 --> 00:03:51,107
+because of what doing them
+allows us to become.
+
+82
+00:03:51,173 --> 00:03:53,633
+What happens when we
+delegate those things?
+
+83
+00:03:53,699 --> 00:03:55,599
+We wanted to invite
+artificial intelligence
+
+84
+00:03:55,665 --> 00:03:57,716
+into a child's imaginative world,
+
+85
+00:03:57,782 --> 00:04:00,604
+without asking the child
+to surrender that world
+
+86
+00:04:00,670 --> 00:04:02,353
+to artificial intelligence.
+
+87
+00:04:02,419 --> 00:04:04,045
+Pictures. Stickers. Play.
+
+88
+00:04:04,111 --> 00:04:06,114
+One Omega agent interprets and converses
+
+89
+00:04:06,180 --> 00:04:07,691
+using a language model.
+
+90
+00:04:07,757 --> 00:04:09,644
+Another Omega agent uses Jev
+
+91
+00:04:09,710 --> 00:04:11,905
+to choose among available actions.
+
+92
+00:04:11,971 --> 00:04:14,003
+A deterministic kernel decides
+
+93
+00:04:14,069 --> 00:04:16,025
+which actions may actually occur.
+
+94
+00:04:16,091 --> 00:04:17,660
+And the child gets to play.
+
+95
+00:04:17,726 --> 00:04:19,161
+We haven't solved all the problems
+
+96
+00:04:19,227 --> 00:04:21,761
+of building artificial
+intelligence for children.
+
+97
+00:04:21,827 --> 00:04:23,183
+But we can be deliberate
+
+98
+00:04:23,249 --> 00:04:26,259
+about which powers we grant,
+which we retain,
+
+99
+00:04:26,325 --> 00:04:27,886
+and what we want our children
+
+100
+00:04:27,952 --> 00:04:29,934
+to become capable of doing themselves.
+
+101
+00:04:30,000 --> 00:04:36,409
+[Piano and strings]
+
+102
+00:04:36,475 --> 00:04:38,067
+Looking back over this year,
+
+103
+00:04:38,133 --> 00:04:41,175
+I'm struck by how much each
+project afforded the next.
+
+104
+00:04:41,241 --> 00:04:43,587
+And looking at the wider
+AI industry today,
+
+105
+00:04:43,653 --> 00:04:47,078
+I'm excited by how much
+this open-source community
+
+106
+00:04:47,144 --> 00:04:48,524
+has already accomplished.
+
+107
+00:04:48,590 --> 00:04:49,776
+Open source
+
+108
+00:04:49,842 --> 00:04:52,504
+isn't waiting for the future to arrive.
+
+109
+00:04:52,995 --> 00:04:54,210
+We're helping build it.
+
+110
+00:04:54,808 --> 00:04:58,593
+In 2027, I'd like to
+explore interoperable worlds,
+
+111
+00:04:58,659 --> 00:05:00,473
+where people
+and artificial intelligences can
+
+112
+00:05:00,539 --> 00:05:04,506
+create, play, collaborate
+and exchange things of value.
+
+113
+00:05:04,824 --> 00:05:06,250
+A bazaar of possibilities,
+
+114
+00:05:06,316 --> 00:05:08,336
+where communities can
+develop their own worlds
+
+115
+00:05:08,402 --> 00:05:10,729
+without becoming isolated
+from one another.
+
+116
+00:05:11,047 --> 00:05:12,927
+I'd like to continue investigating
+
+117
+00:05:12,993 --> 00:05:14,874
+how we can build
+increasingly capable agents
+
+118
+00:05:14,940 --> 00:05:18,171
+without granting them
+increasingly unchecked authority.
+
+119
+00:05:18,489 --> 00:05:19,929
+And how we can develop the very means
+
+120
+00:05:19,995 --> 00:05:21,625
+through which we learn together.
+
+121
+00:05:21,943 --> 00:05:23,388
+But I don't want to do it alone.
+
+122
+00:05:23,706 --> 00:05:24,746
+That's why I'm here.
+
+123
+00:05:25,058 --> 00:05:27,244
+BGI Commons can bring people, projects
+
+124
+00:05:27,310 --> 00:05:28,817
+and bodies of knowledge into contact
+
+125
+00:05:28,883 --> 00:05:30,317
+that might otherwise never meet.
+
+126
+00:05:30,383 --> 00:05:33,420
+What can we build together that
+none of us could build alone?
+
+127
+00:05:33,738 --> 00:05:36,108
+And what can we help one another
+become capable of building?
+
+128
+00:05:36,426 --> 00:05:38,834
+A good team leaves
+handholds for other people.
+
+129
+00:05:39,152 --> 00:05:40,303
+Come build with us.
+
+130
+00:05:40,737 --> 00:05:44,207
+♪ Leave a handhold for another. ♪
+
+131
+00:05:44,849 --> 00:05:47,004
+♪ Come build with us. ♪
+
+132
+00:05:47,070 --> 00:05:52,874
+[The ensemble resolves.]
+

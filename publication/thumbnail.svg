@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">THE HANDHOLDS — What We Built Together in 2026</title>
+  <desc id="desc">Four colored voices meet in a builder's hand. Above the scaffolding, a butterfly from StickerBook meets Chad's gaze.</desc>
+  <defs>
+    <radialGradient id="paper" cx=".56" cy=".35" r=".88">
+      <stop stop-color="#fffdf4"/><stop offset="1" stop-color="#f7ecd5"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0.18" y2="1">
+      <stop stop-color="#ffca62"/><stop offset="1" stop-color="#f48846"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" seed="17" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <circle id="pulse" r="10"/>
+    <g id="beat"><circle r="23" fill="none" stroke="currentColor" stroke-width="2.2"/><circle r="12" fill="currentColor"/></g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#paper)"/>
+  <!-- A break in the disc keeps the original cool ink of the Chad illustration. -->
+  <path d="M1010 174 C 935 74 1003 -63 1138 -63 C 1315 -63 1362 153 1243 237
+    L1197 198 Q1194 183 1187 180 Q1185 163 1202 139 Q1224 79 1199 39
+    Q1187 7 1110 13 Q1084 16 1066 1 L1055 32 Q1044 42 1024 82 L1029 94
+    L1001 127 Q997 142 1015 150 Z" fill="url(#sun)"/>
+  <image id="handholds" x="754" y="-5" width="560" height="746.48" style="mix-blend-mode:multiply"
+    xlink:href="../sources/projects/AlphaClaw/assets/chad/handholds.webp"/>
+  <!-- Four color lines extend the film's last sung phrase into the opening illustration. -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-20 177 C143 92 168 218 336 174 S619 75 791 257" stroke="#176f81" stroke-width="5.5"/>
+    <path d="M-20 81 C133 237 235 77 389 124 S616 258 791 257" stroke="#cf4b27" stroke-width="5"/>
+    <path d="M-20 130 C112 108 202 49 381 93 S607 223 791 257" stroke="#df9220" stroke-width="4"/>
+    <path d="M-20 211 C108 225 189 113 327 151 S582 95 791 257" stroke="#7b6bad" stroke-width="3"/>
+  </g>
+  <use xlink:href="#pulse" x="94" y="101" fill="#df9220"/>
+  <use xlink:href="#beat" x="154" y="160" color="#176f81"/>
+  <use xlink:href="#pulse" x="325" y="150" fill="#7b6bad"/>
+  <use xlink:href="#beat" x="475" y="155" color="#cf4b27"/>
+  <use xlink:href="#pulse" x="609" y="135" fill="#176f81"/>
+  <image id="butterfly" x="784" y="30" width="185" height="172" transform="rotate(-16 875 116)"
+    xlink:href="../sources/projects/stickerbook/assets/_generated_sprite_refresh/cropped/butterfly/rest.png"/>
+  <g text-anchor="middle">
+    <text x="400" y="297" font-family="Gill Sans MT,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="12" fill="#b7482d">THE</text>
+    <text x="397" y="443" textLength="705" lengthAdjust="spacingAndGlyphs" font-family="Garamond,Georgia,serif" font-weight="700" font-size="151" letter-spacing="3" fill="#122b40">HANDHOLDS</text>
+    <path d="M51 483Q361 477 788 482L788 486Q340 484 51 488Z" fill="#217791"/>
+    <text x="399" y="565" font-size="57" textLength="647" lengthAdjust="spacingAndGlyphs" font-family="Garamond,Georgia,serif" font-style="italic" fill="#172b39">What We Built Together in 2026</text>
+  </g>
+  <rect width="1280" height="720" filter="url(#grain)" opacity=".102" style="mix-blend-mode:multiply"/>
+</svg>
